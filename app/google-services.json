@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1064489283880",
+    "firebase_url": "https://ecommerceapp-e16ac-default-rtdb.firebaseio.com",
+    "project_id": "ecommerceapp-e16ac",
+    "storage_bucket": "ecommerceapp-e16ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1064489283880:android:7f5a3517c27bfbebfb601d",
+        "android_client_info": {
+          "package_name": "com.ritesh.ecommerceapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAem8G3uI381a5kWcVd5qRJvGAXhz97n1E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

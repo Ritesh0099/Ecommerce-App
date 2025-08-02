@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ritesh.ecommerceapp">
+
+    <!-- Firebase + Internet permission -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="Ecommerce App"
+        android:icon="@drawable/ritesh"
+        android:roundIcon="@drawable/ritesh"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EcommerceApp">
+
+        <!-- Entry point -->
+        <activity android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Other activities -->
+        <activity android:name=".AdminAddProductActivity" />
+        <activity android:name=".CartActivity" />
+        <activity android:name=".CustomerViewActivity" />
+        <activity android:name=".LoginActivity" />
+
+        <!-- You didn’t mention RegisterActivity, so skipping -->
+        <!-- No need to register Product or ProductAdapter unless they extend Activity -->
+
+    </application>
+
+</manifest>
